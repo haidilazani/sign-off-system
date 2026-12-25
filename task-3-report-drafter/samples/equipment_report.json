@@ -1,0 +1,11 @@
+{
+  "project_name": "Example Pump Station",
+  "report_date": "2026-01-15",
+  "doc_type": "Equipment report",
+  "source_file": "sample_equipment_report.pdf",
+  "values": [
+    {"name": "Flow", "value": "12.5", "unit": "L/s"},
+    {"name": "Pressure", "value": "3.2", "unit": "bar"},
+    {"name": "Power", "value": "7.5", "unit": "kW"}
+  ]
+}

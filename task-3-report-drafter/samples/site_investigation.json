@@ -1,0 +1,11 @@
+{
+  "project_name": "Taman Contoh Block 7",
+  "report_date": "2026-01-08",
+  "doc_type": "Site investigation",
+  "source_file": "sample_site_investigation.pdf",
+  "values": [
+    {"name": "Bearing capacity", "value": "150", "unit": "kPa"},
+    {"name": "Groundwater depth", "value": "2.5", "unit": "m"},
+    {"name": "Boreholes", "value": "4", "unit": "count"}
+  ]
+}

@@ -1,0 +1,8 @@
+.env
+data/
+docs/*.pdf
+results.md
+comparison.md
+.venv/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,11 @@
+{
+  "project_name": "Sample Car Park Phase 2",
+  "report_date": "2026-01-22",
+  "doc_type": "Concrete test",
+  "source_file": "sample_concrete_test.pdf",
+  "values": [
+    {"name": "Compressive strength", "value": "32.5", "unit": "MPa"},
+    {"name": "Slump", "value": "75", "unit": "mm"},
+    {"name": "Age", "value": "28", "unit": "days"}
+  ]
+}

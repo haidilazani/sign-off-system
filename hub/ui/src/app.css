@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@font-face {
+  font-family: "Inter";
+  src: url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html, body, #app { height: 100%; }
+body { margin: 0; background: var(--canvas); color: var(--fg); -webkit-font-smoothing: antialiased; }
+button:not(:disabled) { cursor: pointer; }
+h1:focus { outline: none; }
+::selection { background: var(--select); color: #fff; }
+* { scrollbar-color: var(--track-strong) transparent; }
+
+/* Work travelling between the hub and a subsystem: only while a job runs. */
+@keyframes bus-flow { to { stroke-dashoffset: -16; } }
+.bus-flow { stroke-dasharray: 4 4; }
+@media (prefers-reduced-motion: no-preference) { .bus-flow { animation: bus-flow .7s linear infinite; } }
+
+/* From UI Stacks empty-state. It came as a <style> tag, which the page's security policy refuses. */
+@keyframes ai-loader-0{0%,17.5%{opacity:1}25%,92.5%{opacity:0}100%{opacity:1}}
+@keyframes ai-loader-1{0%,17.5%{opacity:0}25%,42.5%{opacity:1}50%,100%{opacity:0}}
+@keyframes ai-loader-2{0%,42.5%{opacity:0}50%,67.5%{opacity:1}75%,100%{opacity:0}}
+@keyframes ai-loader-3{0%,67.5%{opacity:0}75%,92.5%{opacity:1}100%{opacity:0}}

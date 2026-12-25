@@ -1,0 +1,11 @@
+starlette>=1.0
+uvicorn>=0.50
+cryptography>=44
+python-dotenv>=1.0
+# Used by shared/kcommon/llm.py, which holds the check that a model address is local
+openai>=1.40
+pydantic>=2.7
+httpx>=0.28
+# The subsystems run with this same Python, so install each task folder's requirements.txt as well
+# Tests
+pytest>=8.0

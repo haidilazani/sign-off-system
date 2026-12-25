@@ -1,0 +1,233 @@
+{
+  "site_investigation.pdf": {
+    "status": "OK",
+    "project_name": "Taman Seri Contoh Block A",
+    "report_date": "2026-03-12",
+    "doc_type": "Site investigation",
+    "values": [
+      {
+        "name": "bearing capacity",
+        "value": "150",
+        "unit": "kPa"
+      },
+      {
+        "name": "groundwater depth",
+        "value": "2.4",
+        "unit": "m"
+      },
+      {
+        "name": "boreholes",
+        "value": "3",
+        "unit": "count"
+      },
+      {
+        "name": "borehole depth",
+        "value": "15.0",
+        "unit": "m"
+      }
+    ],
+    "flags_contain": []
+  },
+  "equipment_report.pdf": {
+    "status": "OK",
+    "project_name": "Sungai Rekaan Pump Station",
+    "report_date": "2026-03-18",
+    "doc_type": "Equipment report",
+    "values": [
+      {
+        "name": "flow",
+        "value": "12.5",
+        "unit": "L/s"
+      },
+      {
+        "name": "pressure",
+        "value": "3.2",
+        "unit": "bar"
+      },
+      {
+        "name": "power",
+        "value": "5.5",
+        "unit": "kW"
+      },
+      {
+        "name": "speed",
+        "value": "1,450",
+        "unit": "rpm"
+      }
+    ],
+    "flags_contain": []
+  },
+  "concrete_test.pdf": {
+    "status": "OK",
+    "project_name": "Jambatan Contoh Pier 2",
+    "report_date": "2026-03-25",
+    "doc_type": "Concrete test",
+    "values": [
+      {
+        "name": "compressive strength",
+        "value": "34.5",
+        "unit": "MPa"
+      },
+      {
+        "name": "slump",
+        "value": "75",
+        "unit": "mm"
+      },
+      {
+        "name": "age",
+        "value": "28",
+        "unit": "days"
+      },
+      {
+        "name": "density",
+        "value": "2,385",
+        "unit": "kg/m³"
+      }
+    ],
+    "flags_contain": []
+  },
+  "site_inspection.pdf": {
+    "status": "OK",
+    "project_name": "Menara Rekaan Car Park",
+    "report_date": "2026-04-02",
+    "doc_type": "Site inspection",
+    "values": [
+      {
+        "name": "defects",
+        "value": "7",
+        "unit": "count"
+      },
+      {
+        "name": "area",
+        "value": "420",
+        "unit": "m²"
+      },
+      {
+        "name": "crack width",
+        "value": "0.3",
+        "unit": "mm"
+      }
+    ],
+    "flags_contain": []
+  },
+  "survey_note.pdf": {
+    "status": "OK",
+    "project_name": "Lot Andaian 88 Boundary Survey",
+    "report_date": "2026-04-09",
+    "doc_type": "Survey note",
+    "values": [
+      {
+        "name": "area",
+        "value": "2,450.75",
+        "unit": "m²"
+      },
+      {
+        "name": "level",
+        "value": "14.20",
+        "unit": "m"
+      },
+      {
+        "name": "points",
+        "value": "48",
+        "unit": "count"
+      },
+      {
+        "name": "perimeter",
+        "value": "210.4",
+        "unit": "m"
+      }
+    ],
+    "flags_contain": []
+  },
+  "unseen_memo.pdf": {
+    "status": "OK",
+    "project_name": "Kolam Contoh Booster Set",
+    "report_date": "2026-04-14",
+    "doc_type": "Equipment report",
+    "values": [
+      {
+        "name": "flow",
+        "value": "8.4",
+        "unit": "L/s"
+      },
+      {
+        "name": "pressure",
+        "value": "2.75",
+        "unit": "bar"
+      },
+      {
+        "name": "power",
+        "value": "3.0",
+        "unit": "kW"
+      },
+      {
+        "name": "efficiency",
+        "value": "71",
+        "unit": "%"
+      }
+    ],
+    "flags_contain": []
+  },
+  "missing_field.pdf": {
+    "status": "FLAGGED",
+    "project_name": "Kampung Misal Community Hall",
+    "report_date": "2026-04-02",
+    "doc_type": "Site investigation",
+    "values": [
+      {
+        "name": "bearing capacity",
+        "value": "110",
+        "unit": "kPa"
+      },
+      {
+        "name": "boreholes",
+        "value": "4",
+        "unit": "count"
+      },
+      {
+        "name": "borehole depth",
+        "value": "12.5",
+        "unit": "m"
+      }
+    ],
+    "flags_contain": [
+      "groundwater depth: missing"
+    ]
+  },
+  "wrong_unit.pdf": {
+    "status": "FLAGGED",
+    "project_name": "Gudang Misalan Phase 1",
+    "report_date": "2026-03-27",
+    "doc_type": "Concrete test",
+    "values": [
+      {
+        "name": "compressive strength",
+        "value": "28.0",
+        "unit": "MPa"
+      },
+      {
+        "name": "slump",
+        "value": "7.5",
+        "unit": "cm"
+      },
+      {
+        "name": "age",
+        "value": "7",
+        "unit": "days"
+      }
+    ],
+    "flags_contain": [
+      "slump: unit 'cm' not allowed"
+    ]
+  },
+  "broken.pdf": {
+    "status": "ERROR",
+    "project_name": "",
+    "report_date": "",
+    "doc_type": "",
+    "values": [],
+    "flags_contain": [
+      "not a PDF"
+    ]
+  }
+}

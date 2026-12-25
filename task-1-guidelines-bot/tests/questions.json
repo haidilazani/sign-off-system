@@ -1,0 +1,15 @@
+[
+  {"id": 1, "type": "answerable", "q": "What is the minimum concrete cover for footings cast directly against soil?", "doc": "sample-footing-guide", "pages": [4], "expect": "75 mm"},
+  {"id": 2, "type": "answerable", "q": "What is the maximum bar spacing in a footing mat?", "doc": "sample-footing-guide", "pages": [5], "expect": "300 mm"},
+  {"id": 3, "type": "answerable", "q": "What characteristic strength must footing concrete reach at 28 days?", "doc": "sample-footing-guide", "pages": [6], "expect": "25 MPa"},
+  {"id": 4, "type": "answerable", "q": "Who inspects an excavation before concrete is placed?", "doc": "sample-footing-guide", "pages": [7], "expect": "site supervisor"},
+  {"id": 5, "type": "answerable", "q": "How long are inspection records kept?", "doc": "sample-footing-guide", "pages": [8], "expect": "5 years"},
+  {"id": 6, "type": "answerable", "q": "What is the rated flow of the DP-100 pump?", "doc": "sample-pump-manual", "pages": [4], "expect": "45 L/s"},
+  {"id": 7, "type": "answerable", "q": "What motor power does the DP-100 have?", "doc": "sample-pump-manual", "pages": [4], "expect": "22 kW"},
+  {"id": 8, "type": "answerable", "q": "What torque should the anchor bolts be tightened to?", "doc": "sample-pump-manual", "pages": [5], "expect": "80 Nm"},
+  {"id": 9, "type": "answerable", "q": "How often should the pump bearings be lubricated?", "doc": "sample-pump-manual", "pages": [6], "expect": "2000 operating hours"},
+  {"id": 10, "type": "answerable", "q": "What should I check if the pump cavitates?", "doc": "sample-pump-manual", "pages": [7], "expect": "inlet strainer"},
+  {"id": 11, "type": "unanswerable", "q": "What is the allowable soil bearing pressure for a pad footing?"},
+  {"id": 12, "type": "unanswerable", "q": "What is the maximum noise level of the DP-100 pump?"},
+  {"id": 13, "type": "unanswerable", "q": "How long is the warranty on the mechanical seal?"}
+]
